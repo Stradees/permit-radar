@@ -648,9 +648,20 @@ class FileReportAdapter(BaseAdapter):
         headers: list[str] | None = None
         text_pages: list[str] = []
         with pdfplumber.open(io.BytesIO(content)) as pdf:
-            for page in pdf.pages:
-                text_pages.append(page.extract_text() or "")
-                for table in page.extract_tables() or []:
+            print(f"[info] {self.city}: PDF com {len(pdf.pages)} página(s)")
+            for n, page in enumerate(pdf.pages, 1):
+                try:
+                    text_pages.append(page.extract_text() or "")
+                except Exception as e:  # noqa: BLE001
+                    print(f"[aviso] {self.city}: página {n}: texto ilegível ({e})")
+                    text_pages.append("")
+                try:
+                    tables = page.extract_tables() or []
+                except Exception as e:  # noqa: BLE001
+                    if n == 1:
+                        print(f"[aviso] {self.city}: tabelas ilegíveis no PDF ({e}); vou ler pelo texto")
+                    tables = []
+                for table in tables:
                     for row in table:
                         cells = [re.sub(r"\s+", " ", str(c or "")).strip() for c in row]
                         joined = " ".join(cells).lower()
@@ -662,6 +673,7 @@ class FileReportAdapter(BaseAdapter):
                             out.append({h: v for h, v in zip(headers, cells) if h and v})
         if out:
             print(f"[info] {self.city}: colunas do PDF: {[h for h in (headers or []) if h]}")
+            print(f"[info] {self.city}: exemplo de linha: {out[0]}")
             return out
         rec_re = self.config.get("record_regex")
         if not rec_re:
@@ -719,6 +731,16 @@ class FileReportAdapter(BaseAdapter):
                     continue
                 resp = _http_get(url)
                 data = resp.content
+                print(f"[info] {self.city}: arquivo de {len(data)} bytes, tipo {resp.headers.get('content-type')}, início {data[:8]!r}")
+                if data.lstrip()[:1] == b"<":
+                    # página HTML em vez do arquivo: segue o link do arquivo de verdade (ex.: ArchiveCenter/ViewFile)
+                    m = re.search(rb'href=["\']([^"\']*(?:ViewFile|DocumentCenter/View|\.pdf|\.xlsx?|\.csv)[^"\']*)', data, re.I)
+                    if m:
+                        real = urljoin(url, m.group(1).decode("utf-8", "replace").replace("&amp;", "&"))
+                        print(f"[info] {self.city}: a página aponta para o arquivo {real}")
+                        resp = _http_get(real)
+                        data = resp.content
+                        print(f"[info] {self.city}: arquivo de {len(data)} bytes, início {data[:8]!r}")
                 if data[:4] == b"%PDF":
                     parsed = self._parse_pdf(data)
                 elif data[:2] == b"PK":
@@ -728,7 +750,9 @@ class FileReportAdapter(BaseAdapter):
                 print(f"[info] {self.city}: {len(parsed)} linhas em {url}")
                 rows += parsed
             except Exception as e:  # noqa: BLE001
+                import traceback
                 print(f"[erro] {self.city}: falha ao ler {url}: {e}")
+                print("        " + traceback.format_exc().strip().splitlines()[-3].strip())
         return rows
 
     def fetch(self, days_back: int = 2) -> list[dict]:
