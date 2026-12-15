@@ -587,7 +587,7 @@ def _norm_header(h) -> str:
 
 
 class FileReportAdapter(BaseAdapter):
-    """Cidades que publicam os permits emitidos em arquivos mensais (Excel ou CSV),
+    """Cidades que publicam os permits emitidos em arquivos (Excel, CSV ou PDF),
     como Reading. O adaptador abre a página de índice, acha os links dos arquivos mais
     recentes, baixa, localiza a linha de cabeçalho e traduz as colunas.
 
@@ -639,6 +639,71 @@ class FileReportAdapter(BaseAdapter):
             print(f"[info] {self.city}: colunas do arquivo: {list(rows[0].keys())}")
         return rows
 
+    def _parse_pdf(self, content: bytes) -> list[dict]:
+        """Relatórios em PDF (ex.: Wellesley, Archive Center da CivicPlus). Primeiro tenta as
+        tabelas do PDF; se o PDF não tiver tabela desenhada, cai para a leitura por texto,
+        separando um registro a cada número de permit (config: record_regex)."""
+        import pdfplumber
+        out: list[dict] = []
+        headers: list[str] | None = None
+        text_pages: list[str] = []
+        with pdfplumber.open(io.BytesIO(content)) as pdf:
+            for page in pdf.pages:
+                text_pages.append(page.extract_text() or "")
+                for table in page.extract_tables() or []:
+                    for row in table:
+                        cells = [re.sub(r"\s+", " ", str(c or "")).strip() for c in row]
+                        joined = " ".join(cells).lower()
+                        if sum(1 for c in cells if c) >= 3 and sum(t in joined for t in self.HEADER_TOKENS) >= 2 \
+                                and not re.search(r"\d{1,2}/\d{1,2}/\d{2,4}", joined):
+                            headers = [_norm_header(c) for c in cells]   # cabeçalho (repete a cada página)
+                            continue
+                        if headers and any(cells):
+                            out.append({h: v for h, v in zip(headers, cells) if h and v})
+        if out:
+            print(f"[info] {self.city}: colunas do PDF: {[h for h in (headers or []) if h]}")
+            return out
+        rec_re = self.config.get("record_regex")
+        if not rec_re:
+            print(f"[aviso] {self.city}: PDF sem tabela e sem record_regex na configuração")
+            return out
+        text = "\n".join(text_pages)
+        starts = [m.start() for m in re.finditer(rec_re, text)]
+        types = self.config.get("work_types", [])
+        for i, s in enumerate(starts):
+            chunk = re.sub(r"\s+", " ", text[s: starts[i + 1] if i + 1 < len(starts) else len(text)])
+            num = re.match(rec_re, chunk).group(0)
+            date_m = re.search(r"\b(\d{1,2}/\d{1,2}/\d{4})\b", chunk)
+            cost_m = re.findall(r"\$\s?([\d,]+(?:\.\d{2})?)", chunk)
+            addr_m = re.search(self.config.get("address_regex", r"\d+[A-Z0-9 \-]*?,\s*[A-Z ]+,\s*MA\s*\d{5}"), chunk)
+            phone_m = re.search(r"\(?\d{3}\)?[\s.\-]?\d{3}[\s.\-]?\d{4}", chunk)
+            applicant = None
+            if phone_m:
+                before = chunk[: phone_m.start()]
+                if addr_m and addr_m.end() <= phone_m.start():
+                    before = chunk[addr_m.end(): phone_m.start()]
+                before = re.sub(rec_re, "", before)
+                before = re.sub(r"Building Permit\s*-\s*\w+", "", before)
+                words = re.findall(r"[A-Za-z][A-Za-z.'\-]*", before)
+                applicant = " ".join(words[-4:]) if words else None
+            wtype = next((t for t in types if re.search(re.escape(t), chunk, re.I)), None)
+            desc = chunk
+            if wtype:
+                desc = chunk.split(wtype, 1)[1]
+            desc = re.sub(r"\$\s?[\d,]+(?:\.\d{2})?", "", desc).strip()[:300]
+            out.append({
+                "permit_number": num,
+                "address": addr_m.group(0) if addr_m else None,
+                "applicant_name": applicant,
+                "applicant_phone": phone_m.group(0) if phone_m else None,
+                "date_submitted": date_m.group(1) if date_m else None,
+                "type_of_proposed_work": wtype,
+                "brief_description": desc,
+                "total_estimated_cost": cost_m[-1] if cost_m else None,
+            })
+        print(f"[info] {self.city}: {len(out)} registros lidos do texto do PDF")
+        return out
+
     def fetch_raw(self, days_back: int) -> list[dict]:
         index_url = self.config["index_url"]
         if not robots_allows(index_url):
@@ -654,7 +719,12 @@ class FileReportAdapter(BaseAdapter):
                     continue
                 resp = _http_get(url)
                 data = resp.content
-                parsed = self._parse_xlsx(data) if data[:2] == b"PK" else self._parse_csv(data)
+                if data[:4] == b"%PDF":
+                    parsed = self._parse_pdf(data)
+                elif data[:2] == b"PK":
+                    parsed = self._parse_xlsx(data)
+                else:
+                    parsed = self._parse_csv(data)
                 print(f"[info] {self.city}: {len(parsed)} linhas em {url}")
                 rows += parsed
             except Exception as e:  # noqa: BLE001

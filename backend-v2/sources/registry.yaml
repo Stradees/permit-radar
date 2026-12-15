@@ -92,6 +92,39 @@ states:
 
       # ======================= PDF: PRECISAM DE ADAPTADOR DE PLATAFORMA =======================
 
+      - name: Wellesley
+        source_type: file_report
+        status: experimental
+        access: file_report
+        config:
+          # Archive Center da prefeitura: um relatório por ano, atualizado mais ou menos todo mês
+          # ("Report of Permits Issued" no menu do Building Department). O mais novo vem primeiro.
+          index_url: "https://wellesleyma.gov/Archive.aspx?AMID=36"
+          link_regex: 'Archive\.aspx\?ADID=\d+'
+          link_text_regex: "Residential Permits"
+          max_files: 1
+          min_days_back: 60
+          record_regex: '(?:RES|COM)-\d{2}-\d+'
+          work_types: ["New Single Family", "New Two Family", "New Dwelling", "New Building", "Accessory Dwelling",
+                       "Addition", "Alterations", "Accessory Building", "Demolition"]
+        field_map:
+          permit_number: [record, record_]
+          address: [full_address]
+          issue_date: [date_submitted]        # o relatório traz a data do pedido, não a de emissão
+          permit_type: [type_of_proposed_work, record_type]
+          description: [brief_description_of_proposed_work, brief_description]
+          estimated_value: [total_estimated_cost]
+          applicant: [applicant_name]
+          contractor: [applicant_name]        # quem tira o permit em Wellesley é o construtor registrado (CSL)
+        source_link: "https://wellesleyma.gov/Archive.aspx?AMID=36"
+
+      - name: Natick
+        source_type: unknown
+        status: to_investigate
+        access: search_by_address_or_record
+        portal_url: "https://natickma.portal.opengov.com/"
+        notes: "OpenGov. Conferir robots.txt; se bloquear (como Newton e Watertown), usar pedido formal de dados (Public Records Law) ou as pautas do Planning Board."
+
       - name: Newton
         source_type: opengov_portal
         status: robots_blocked
