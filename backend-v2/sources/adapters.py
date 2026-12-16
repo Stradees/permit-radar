@@ -114,7 +114,7 @@ def classify_permit(permit_type, description=None) -> str:
         return "Unspecified"      # sigla sem significado confirmado e sem descrição que ajude
     if not d.strip() and re.fullmatch(r"\s*(resi|comm|residential|commercial)\.?\s*", t, re.I):
         return "Unspecified"      # "residencial" ou "comercial" sozinho não diz se é obra nova, ampliação ou reforma
-    if re.search(r"new construction|erect", t, re.I):
+    if re.search(r"new construction|erect|new (?:single|two|three|multi)[- ]?family|new dwelling", t, re.I):
         return "New Construction"
     if NEW_CONSTRUCTION_DESC_RE.search(d) and not WORK_ON_EXISTING_RE.search(d):
         return "New Construction"
@@ -690,8 +690,11 @@ class FileReportAdapter(BaseAdapter):
             num = re.match(rec_re, chunk).group(0)
             date_m = re.search(r"\b(\d{1,2}/\d{1,2}/\d{4})\b", chunk)
             cost_m = re.findall(r"\$\s?([\d,]+(?:\.\d{2})?)", chunk)
-            addr_m = re.search(self.config.get("address_regex", r"\d+[A-Z0-9 \-]*?,\s*[A-Z ]+,\s*MA\s*\d{5}"), chunk)
-            phone_m = re.search(r"\(?\d{3}\)?[\s.\-]?\d{3}[\s.\-]?\d{4}", chunk)
+            phone_m = re.search(r"\(?\d{3,4}\)?[\s.\-]?\d{3}[\s.\-]?\d{4}", chunk)
+            no_phone = chunk[:phone_m.start()] + " " * (phone_m.end() - phone_m.start()) + chunk[phone_m.end():] if phone_m else chunk
+            addr_m = re.search(self.config.get("address_regex",
+                               r"\b\d+[A-Z]?(?:-\d+[A-Z]?)?\s+[A-Z][A-Z0-9 .'\-]*?(?:,\s*Unit\s+[A-Z0-9\-]+)?,\s*[A-Z ]+,\s*MA\s*\d{5}"),
+                               no_phone)
             applicant = None
             if phone_m:
                 before = chunk[: phone_m.start()]
@@ -701,13 +704,18 @@ class FileReportAdapter(BaseAdapter):
                 before = re.sub(r"Building Permit\s*-\s*\w+", "", before)
                 words = re.findall(r"[A-Za-z][A-Za-z.'\-]*", before)
                 applicant = " ".join(words[-4:]) if words else None
-            wm = None
+            # o tipo de obra fica logo antes do custo; pega a ocorrência mais à direita antes do último "$"
+            cost_pos = chunk.rfind("$")
+            limit = cost_pos if cost_pos > 0 else len(chunk)
+            wm, wtype = None, None
             for t in types:
-                wm = re.search(re.escape(t), chunk, re.I)
-                if wm:
-                    break
-            wtype = wm.group(0) if wm else None
-            desc = chunk[wm.end():] if wm else chunk
+                for m in re.finditer(re.escape(t), chunk[:limit], re.I):
+                    if wm is None or m.end() > wm.end() or (m.end() == wm.end() and m.start() < wm.start()):
+                        wm, wtype = m, t
+            # no relatório a descrição vem antes do tipo de obra, logo depois de "zoneamento + área do lote"
+            pre = chunk[:wm.start()] if wm else chunk
+            lots = list(re.finditer(r"\b[A-Z]{1,3}\d{1,3}\s+[\d,]{3,}\s+", pre))
+            desc = pre[lots[-1].end():] if lots else pre[-250:]
             desc = re.sub(r"\$\s?[\d,]+(?:\.\d{2})?", "", desc).strip()[:300]
             out.append({
                 "permit_number": num,

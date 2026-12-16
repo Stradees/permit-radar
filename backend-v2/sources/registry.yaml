@@ -94,7 +94,7 @@ states:
 
       - name: Wellesley
         source_type: file_report
-        status: experimental
+        status: confirmed
         access: file_report
         config:
           # Archive Center da prefeitura: um relatório por ano, atualizado mais ou menos todo mês
