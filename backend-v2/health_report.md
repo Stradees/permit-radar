@@ -1,4 +1,4 @@
-# Permit Radar — teste de saúde das cidades (2026-12-15)
+# Permit Radar — teste de saúde das cidades (2026-12-16)
 
 Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_required: 4, needs_adapter: 2, planning_only: 1, robots_blocked: 15, to_investigate: 20
 
@@ -33,7 +33,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | Lexington (massachusetts) | robots_blocked | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | Lowell (massachusetts) | to_investigate | search_by_address_or_record | 1/1 | CivicPlus, Tyler (EnerGov/MUNIS) | — |
 | West Springfield (massachusetts) | to_investigate | open_data_api | 1/1 | ArcGIS | — |
-| Taunton (massachusetts) | confirmed | search_by_address_or_record | 4/4 | Accela, CivicPlus, PermitEyes | 35 permits |
+| Taunton (massachusetts) | confirmed | search_by_address_or_record | 4/4 | Accela, CivicPlus, PermitEyes | 36 permits |
 | Falmouth (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 50 permits |
 | Stockbridge (massachusetts) | confirmed | search_by_address_or_record | 3/4 | PermitEyes | 6 permits |
 | Arlington (massachusetts) | to_investigate | search_by_address_or_record | — | — | — |
@@ -46,15 +46,15 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | Braintree (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 63 permits |
 | Easthampton (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 8 permits |
 | Fairhaven (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 27 permits |
-| Foxborough (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 23 permits |
+| Foxborough (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 20 permits |
 | Hanson (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 19 permits |
 | Hopedale (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 4 permits |
 | Ipswich (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 21 permits |
 | Lincoln (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 11 permits |
 | Otis (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 9 permits |
-| Rehoboth (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 17 permits |
-| Sandwich (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 61 permits |
-| West Bridgewater (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 18 permits |
+| Rehoboth (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 15 permits |
+| Sandwich (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 57 permits |
+| West Bridgewater (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 17 permits |
 | Portsmouth (new_hampshire) | robots_blocked | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | Concord (new_hampshire) | to_investigate | search_by_address_or_record | 1/1 | CivicPlus, Tyler (EnerGov/MUNIS) | — |
 | Dover (new_hampshire) | to_investigate | search_by_address_or_record | 2/2 | ArcGIS, Tyler (EnerGov/MUNIS) | — |
@@ -107,8 +107,10 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - Coleta de teste (14 dias): 52 permits. Exemplo: {'permit_number': 'B-26-1006', 'address': '338 WEST STREET, Reading, MA 01867', 'permit_type': 'Siding', 'category': 'Renovation', 'estimated_value': 15000.0, 'contractor': 'bryan long', 'issue_date': '2026-11-24'}
 - Mensagens da coleta de teste:
     [info] Reading: 2 arquivo(s) de relatório encontrado(s)
+    [info] Reading: arquivo de 37089 bytes, tipo application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, início b'PK\x03\x04\x14\x00\x06\x00'
     [info] Reading: colunas do arquivo (Building-Monthly-Report_2026_re): ['record', 'record_type', 'applicant_name', 'owner_name', 'full_address', 'applicant_email', 'date_submitted', 'permit_license_issued_date', 'project_cost_please_enter_a_whole_number_no_comma_or_decimals', 'total_paid', 'permit_for', 'work_description_please_provide_a_detailed_description_of_the_work_being_done', 'record_status']
     [info] Reading: 80 linhas em https://www.readingma.gov/DocumentCenter/View/25420/November-2026---Building-Permits-Issued
+    [info] Reading: arquivo de 49271 bytes, tipo application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, início b'PK\x03\x04\x14\x00\x06\x00'
     [info] Reading: colunas do arquivo (WEBSITE-Building-Permits-Issued): ['record', 'record_type', 'document_title', 'type', 'full_address', 'owner_name', 'applicant_name', 'dba', 'applicant_phoneno', 'date_issued', 'permit_for', 'work_description', 'project_cost', 'total_paid', 'record_status', 'applicant_email', 'owner_email']
     [info] Reading: 112 linhas em https://www.readingma.gov/DocumentCenter/View/25226/October-2026---Building-Permits-Issued
     [info] Reading: 66 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
@@ -117,7 +119,10 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - Coleta de teste (14 dias): 0 permits. Exemplo: None
 - Mensagens da coleta de teste:
     [info] Wellesley: 1 arquivo(s) de relatório encontrado(s)
+    [info] Wellesley: arquivo de 716186 bytes, tipo application/pdf, início b'%PDF-1.7'
+    [info] Wellesley: PDF com 39 página(s)
     [erro] Wellesley: falha ao ler https://wellesleyma.gov/Archive.aspx?ADID=984: list index out of range
+            desc = chunk.split(wtype, 1)[1]
 
 ### Natick (massachusetts) — to_investigate
 - https://natickma.portal.opengov.com/ → HTTP 200 · título: OpenGov · plataforma: OpenGov/ViewpointCloud · robots.txt: NÃO permitido
@@ -324,14 +329,14 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us/taunton/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.us/taunton/loginuser.php | https://permiteyes.us/taunton/publicview.php
 - Endereços de dados candidatos: https://permiteyes.us/taunton/controller/getvalues_controller.php | https://permiteyes.us/taunton/ajax/getpublicview.php | https://www.taunton-ma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback= | https://permiteyes.us/taunton/controller/userregistration_controller.php
-- Coleta de teste (14 dias): 35 permits. Exemplo: {'permit_number': 'BP-2027-0826', 'address': '91 field stone road', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': 31600.0, 'contractor': 'luis mizhirumbay', 'issue_date': '2026-12-03'}
+- Coleta de teste (14 dias): 36 permits. Exemplo: {'permit_number': 'BP-2027-0842', 'address': '40 edgewater lane', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': 57955.0, 'contractor': 'kristopher maiato', 'issue_date': '2026-12-08'}
 - Mensagens da coleta de teste:
     [info] Taunton: endereço de dados getpublicview.php (pedido simples); colunas: ['App.', 'Permit', 'Insp.', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Contractor Name', 'Estimated Cost', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status']
     [info] Taunton: 15 cabeçalhos para 14 células; cabeçalhos sem dado: ['applicant']
-    [info] Taunton: 42005 registros; data no início=2022-05-10, no fim=2026-12-15; mais novos no end
+    [info] Taunton: 42009 registros; data no início=2022-05-10, no fim=2026-12-15; mais novos no end
     [info] Taunton: exemplo de linha: {'ap_no': '5990', 'appl_date': '12/20/21', 'issue_date': '03/08/22', 'site_address': '141 oak street', 'owner': 'city of taunton', 'contractor_name': 'test', 'estimated_cost': '1000.00', 'brief_description': 'water heater replacement', 'appl_type': 'PLUMB.', 'permit_number': 'P-22-0001', 'appl_status': 'Closed'}
-    [info] Taunton: tipos nas 200 linhas lidas: [('PLUMB.', 56), ('GAS', 47), ('ELECT.', 42), ('RESI.', 34), ('CI', 19), ('COMM.', 1), ('CO (Comm)', 1)]
-    [info] Taunton: 165 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
+    [info] Taunton: tipos nas 200 linhas lidas: [('PLUMB.', 54), ('GAS', 46), ('ELECT.', 42), ('RESI.', 35), ('CI', 21), ('COMM.', 1), ('CO (Comm)', 1)]
+    [info] Taunton: 164 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
     [info] Taunton: data mais recente encontrada: 2026-12-15
 
 ### Falmouth (massachusetts) — confirmed
@@ -423,7 +428,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 ### Foxborough (massachusetts) — confirmed
 - https://permiteyes.us/foxborough/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Endereços de dados candidatos: https://permiteyes.us/foxborough/publicattachments.php?application_id= | https://permiteyes.us/foxborough/controller/getvalues_controller.php
-- Coleta de teste (14 dias): 23 permits. Exemplo: {'permit_number': 'R-26-1064', 'address': '58 north high street', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': 13242.43, 'contractor': 'connell roofing, inc/benjamin connell, benjamin connell', 'issue_date': '2026-12-15'}
+- Coleta de teste (14 dias): 20 permits. Exemplo: {'permit_number': 'R-26-1064', 'address': '58 north high street', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': 13242.43, 'contractor': 'connell roofing, inc/benjamin connell, benjamin connell', 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
     [info] Foxborough: endereço de dados getpublicview.php (pedido completo); colunas: ['App.', 'Permit', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Contractor Name', 'Contractor Email', 'Estimated Cost', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status', '']
     [info] Foxborough: 16 cabeçalhos para 14 células; cabeçalhos sem dado: ['appl_date', 'brief_description']
@@ -500,7 +505,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 ### Rehoboth (massachusetts) — confirmed
 - https://permiteyes.us/rehoboth/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Endereços de dados candidatos: https://permiteyes.us/rehoboth/publicattachments.php?application_id= | https://permiteyes.us/rehoboth/controller/getvalues_controller.php
-- Coleta de teste (14 dias): 17 permits. Exemplo: {'permit_number': 'R-26-0664', 'address': '230 agricultural ave', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
+- Coleta de teste (14 dias): 15 permits. Exemplo: {'permit_number': 'R-26-0664', 'address': '230 agricultural ave', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
     [info] Rehoboth: endereço de dados getpublicview.php (pedido completo); colunas: ['Appl.', 'Permit', 'Insp.', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Appl. Type', 'Permit Number', 'Appl. Status', 'Att.']
     [info] Rehoboth: 13 cabeçalhos para 12 células; cabeçalhos sem dado: ['applicant']
@@ -513,7 +518,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 ### Sandwich (massachusetts) — confirmed
 - https://permiteyes.us/sandwich/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Endereços de dados candidatos: https://permiteyes.us/sandwich/controller/getvalues_controller.php
-- Coleta de teste (14 dias): 61 permits. Exemplo: {'permit_number': '30485', 'address': '7 cross street', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-07'}
+- Coleta de teste (14 dias): 57 permits. Exemplo: {'permit_number': '30485', 'address': '7 cross street', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-07'}
 - Mensagens da coleta de teste:
     [info] Sandwich: endereço de dados getpublichome.php (pedido completo); colunas: ['Application', 'Permit', 'Inspection', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Appl. Type', 'Permit Number', 'Appl. Status']
     [info] Sandwich: 12 cabeçalhos para 10 células; cabeçalhos sem dado: ['application', 'applicant']
@@ -526,7 +531,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 ### West Bridgewater (massachusetts) — confirmed
 - https://permiteyes.us/westbridgewater/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Endereços de dados candidatos: https://permiteyes.us/westbridgewater/publicattachments.php?application_id= | https://permiteyes.us/westbridgewater/controller/getvalues_controller.php | https://permiteyes.us/westbridgewater/ajax/getbuildingpublichome.php
-- Coleta de teste (14 dias): 18 permits. Exemplo: {'permit_number': 'R-26-0425', 'address': '331 north elm st', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-14'}
+- Coleta de teste (14 dias): 17 permits. Exemplo: {'permit_number': 'R-26-0425', 'address': '331 north elm st', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-14'}
 - Mensagens da coleta de teste:
     [info] West Bridgewater: endereço de dados getbuildingpublichome.php (pedido completo); colunas: ['Application', 'Permit', 'Inspection', 'App.', 'Permit', 'COC', 'Insp.', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Parcel No.', 'Street No.', 'Street Name', 'Applicant', 'Owner', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status', 'Att.']
     [info] West Bridgewater: 20 cabeçalhos para 17 células; cabeçalhos sem dado: ['application', 'inspection']
