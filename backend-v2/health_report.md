@@ -6,16 +6,16 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | --- | --- | --- | --- | --- | --- |
 | Boston (massachusetts) | confirmed | open_data_api | — | — | 359 permits |
 | Cambridge (massachusetts) | confirmed | open_data_api | — | — | 26 permits |
-| Worcester (massachusetts) | confirmed | open_data_api | — | — | 158 permits |
+| Worcester (massachusetts) | confirmed | open_data_api | — | — | 151 permits |
 | Reading (massachusetts) | confirmed | file_report | 3/3 | CivicPlus, OpenGov/ViewpointCloud | 52 permits |
-| Wellesley (massachusetts) | experimental | file_report | — | — | 0 permits |
+| Wellesley (massachusetts) | experimental | file_report | — | — | 73 permits |
 | Natick (massachusetts) | to_investigate | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | Newton (massachusetts) | robots_blocked | search_by_address_or_record | 1/2 | OpenGov/ViewpointCloud | — |
 | Brookline (massachusetts) | needs_adapter | search_by_address_or_record | 4/4 | Accela | — |
-| North Reading (massachusetts) | confirmed | search_by_address_or_record | 3/3 | CivicPlus, PermitEyes | 17 permits |
-| Concord (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 46 permits |
+| North Reading (massachusetts) | confirmed | search_by_address_or_record | 3/3 | CivicPlus, PermitEyes | 16 permits |
+| Concord (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 40 permits |
 | Mansfield (massachusetts) | login_required | login_required | 3/3 | ArcGIS, CivicPlus, PermitEyes | ERRO |
-| Pittsfield (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 107 permits |
+| Pittsfield (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 94 permits |
 | Great Barrington (massachusetts) | confirmed | search_by_address_or_record | 3/4 | CivicPlus, PermitEyes | 14 permits |
 | Danvers (massachusetts) | address_only | address_only | 0/1 | CivicPlus | — |
 | Sudbury (massachusetts) | address_only | address_only | 3/3 | OpenGov/ViewpointCloud | — |
@@ -23,8 +23,8 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | Needham (massachusetts) | login_required | login_required | 3/3 | CivicPlus, OpenGov/ViewpointCloud | — |
 | Northampton (massachusetts) | planning_only | planning_only | 3/3 | CivicPlus, OpenGov/ViewpointCloud | — |
 | Watertown (massachusetts) | robots_blocked | search_by_address_or_record | 4/4 | CivicPlus, OpenGov/ViewpointCloud | — |
-| Hingham (massachusetts) | confirmed | search_by_address_or_record | 2/3 | CivicPlus, PermitEyes | 47 permits |
-| Attleboro (massachusetts) | confirmed | search_by_address_or_record | 3/4 | CivicPlus, PermitEyes | 70 permits |
+| Hingham (massachusetts) | confirmed | search_by_address_or_record | 2/3 | CivicPlus, PermitEyes | 41 permits |
+| Attleboro (massachusetts) | confirmed | search_by_address_or_record | 3/4 | CivicPlus, PermitEyes | 60 permits |
 | Springfield (massachusetts) | robots_blocked | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | New Bedford (massachusetts) | robots_blocked | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | Haverhill (massachusetts) | robots_blocked | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
@@ -33,8 +33,8 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | Lexington (massachusetts) | robots_blocked | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | Lowell (massachusetts) | to_investigate | search_by_address_or_record | 1/1 | CivicPlus, Tyler (EnerGov/MUNIS) | — |
 | West Springfield (massachusetts) | to_investigate | open_data_api | 1/1 | ArcGIS | — |
-| Taunton (massachusetts) | confirmed | search_by_address_or_record | 4/4 | Accela, CivicPlus, PermitEyes | 36 permits |
-| Falmouth (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 50 permits |
+| Taunton (massachusetts) | confirmed | search_by_address_or_record | 4/4 | Accela, CivicPlus, PermitEyes | 30 permits |
+| Falmouth (massachusetts) | confirmed | search_by_address_or_record | 4/4 | CivicPlus, PermitEyes | 47 permits |
 | Stockbridge (massachusetts) | confirmed | search_by_address_or_record | 3/4 | PermitEyes | 6 permits |
 | Arlington (massachusetts) | to_investigate | search_by_address_or_record | — | — | — |
 | Weston (massachusetts) | to_investigate | search_by_address_or_record | — | — | — |
@@ -43,8 +43,8 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | Cohasset (massachusetts) | to_investigate | file_report | — | — | — |
 | Holland (massachusetts) | to_investigate | file_report | — | — | — |
 | Ludlow (massachusetts) | to_investigate | file_report | — | — | — |
-| Braintree (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 63 permits |
-| Easthampton (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 8 permits |
+| Braintree (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 55 permits |
+| Easthampton (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 5 permits |
 | Fairhaven (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 27 permits |
 | Foxborough (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 20 permits |
 | Hanson (massachusetts) | confirmed | search_by_address_or_record | 1/1 | PermitEyes | 19 permits |
@@ -93,7 +93,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
     [info] Cambridge / Addition/Alteration: 22 registros recentes encontrados
 
 ### Worcester (massachusetts) — confirmed
-- Coleta de teste (14 dias): 158 permits. Exemplo: {'permit_number': 'B-26-5249', 'address': '3 Potomska St Worcester MA 01602', 'permit_type': 'Building Permit (type not listed)', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-10'}
+- Coleta de teste (14 dias): 151 permits. Exemplo: {'permit_number': 'B-26-5249', 'address': '3 Potomska St Worcester MA 01602', 'permit_type': 'Building Permit (type not listed)', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-10'}
 - Mensagens da coleta de teste:
     [info] Worcester: 7 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
     [info] Worcester: permit mais recente emitido em: 2026-12-10
@@ -116,13 +116,15 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
     [info] Reading: 66 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
 
 ### Wellesley (massachusetts) — experimental
-- Coleta de teste (14 dias): 0 permits. Exemplo: None
+- Coleta de teste (14 dias): 73 permits. Exemplo: {'permit_number': 'RES-26-911', 'address': '617-839-7097 81 GLEN ROAD, WELLESLEY, MA 02481', 'permit_type': 'addition', 'category': 'Addition', 'estimated_value': 670000.0, 'contractor': 'Silvano Malafaia', 'issue_date': '2026-10-29'}
 - Mensagens da coleta de teste:
     [info] Wellesley: 1 arquivo(s) de relatório encontrado(s)
     [info] Wellesley: arquivo de 716186 bytes, tipo application/pdf, início b'%PDF-1.7'
     [info] Wellesley: PDF com 39 página(s)
-    [erro] Wellesley: falha ao ler https://wellesleyma.gov/Archive.aspx?ADID=984: list index out of range
-            desc = chunk.split(wtype, 1)[1]
+    [info] Wellesley: PDF sem tabela; lendo pelo texto (975 registros). Amostra: 'RES-26-749 Building Permit - Residential James Youngblood (1603) 765-2375 62 CARISBROOKE ROAD, WELLESLEY, MA 02481 9/22/2026 14:16 Active 71-2 Sullivan, Sean T, Trustee & 62 Carisbrooke 1936 SR20 125352 Remove existing pool, build new pool and pool house Accessory Building $1,500,000.00 Road Nominee Trust RES-26-700 Building Permit - Residential Conor Sullivan (617) 365-2424 229 LOWELL ROAD, WELLE'
+    [info] Wellesley: 975 registros lidos do texto do PDF
+    [info] Wellesley: 975 linhas em https://wellesleyma.gov/Archive.aspx?ADID=984
+    [info] Wellesley: 14 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
 
 ### Natick (massachusetts) — to_investigate
 - https://natickma.portal.opengov.com/ → HTTP 200 · título: OpenGov · plataforma: OpenGov/ViewpointCloud · robots.txt: NÃO permitido
@@ -147,7 +149,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us/northreading/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.us/northreading/publicview.php
 - Endereços de dados candidatos: https://permiteyes.us/northreading/controller/getvalues_controller.php | https://www.northreadingma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback=
-- Coleta de teste (14 dias): 17 permits. Exemplo: {'permit_number': 'R-26-0771', 'address': '308 haverhill st', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-14'}
+- Coleta de teste (14 dias): 16 permits. Exemplo: {'permit_number': 'R-26-0771', 'address': '308 haverhill st', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-14'}
 - Mensagens da coleta de teste:
     [info] North Reading: endereço de dados getbuildingpublichome.php (pedido completo); colunas: ['Application', 'Permit', 'Inspection', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Appl. Type', 'Permit Number', 'Appl. Status', '']
     [info] North Reading: 13 cabeçalhos para 12 células; cabeçalhos sem dado: ['applicant']
@@ -164,7 +166,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us/concord/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.us/concord/loginuser.php | https://permiteyes.us/concord/publicview.php
 - Endereços de dados candidatos: https://permiteyes.us/concord/controller/getvalues_controller.php | https://www.concordma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback= | https://permiteyes.us/concord/controller/userregistration_controller.php
-- Coleta de teste (14 dias): 46 permits. Exemplo: {'permit_number': 'R-26-1010', 'address': '55 allen farm ln', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
+- Coleta de teste (14 dias): 40 permits. Exemplo: {'permit_number': 'R-26-1010', 'address': '55 allen farm ln', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
     [info] Concord: endereço de dados getbuildingpublichome.php (pedido completo); colunas: ['Application', 'Description of Work', 'Fees Paid', 'Permit', 'Inspection', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Appl. Type', 'Permit Number', 'Appl. Status', '']
     [info] Concord: 15 cabeçalhos para 12 células; cabeçalhos sem dado: ['application', 'applicant', 'col14']
@@ -194,7 +196,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us//assets/global/plugins/simple-line-icons/simple-line-icons.min.css → HTTP 200 · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.us//assets/global/plugins/font-awesome/css/font-awesome.min.css | https://permiteyes.us//assets/global/plugins/simple-line-icons/simple-line-icons.min.css | https://permiteyes.us//assets/global/plugins/bootstrap/css/bootstrap.css | https://permiteyes.us//assets/global/plugins/fullcalendar/fullcalendar.min.css | https://permiteyes.us//assets/global/plugins/fullcalendar/scheduler.min.css | https://permiteyes.us//assets/global/plugins/jquery-qtip-custom/jquery.qtip.min.css | https://permiteyes.us//assets/global/css/components-md.css | https://permiteyes.us//assets/global/css/plugins-md.css | https://permiteyes.us/berkshire/publicview.php
 - Endereços de dados candidatos: https://permiteyes.us/berkshire/controller/getvalues_controller.php | https://permiteyes.us/berkshire/publicviewmodal.php | https://residentagent-api-production.azurewebsites.net | https://www.pittsfieldma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback=
-- Coleta de teste (14 dias): 107 permits. Exemplo: {'permit_number': 'R-26-1658', 'address': '31 clydesdale dr', 'permit_type': 'RESI', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
+- Coleta de teste (14 dias): 94 permits. Exemplo: {'permit_number': 'R-26-1658', 'address': '31 clydesdale dr', 'permit_type': 'RESI', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
     [info] Pittsfield: abas de cidades encontradas: [('0fb1f327-10de-11ee-9520-00e04c68c964', '', 'ajax/getpublichome.php')]
     [info] Pittsfield: usando town_id=0fb1f327-10de-11ee-9520-00e04c68c964 ()
@@ -266,7 +268,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - http://www.permiteyes.net/hingham/building/homepage.asp → HTTP 404 · título: 404 - File or directory not found. · plataforma: PermitEyes · robots.txt: n/d
 - Portais encontrados na página da prefeitura: http://www.permiteyes.net/hingham/building/homepage.asp
 - Endereços de dados candidatos: https://permiteyes.us/hingham/publicattachments.php?application_id= | https://permiteyes.us/hingham/controller/getvalues_controller.php | https://permiteyes.us/hingham/ajax/getbuildingpublichome.php | https://www.hingham-ma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback=
-- Coleta de teste (14 dias): 47 permits. Exemplo: {'permit_number': 'C-26-1185', 'address': '366 main street', 'permit_type': 'COMM.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-10'}
+- Coleta de teste (14 dias): 41 permits. Exemplo: {'permit_number': 'C-26-1185', 'address': '366 main street', 'permit_type': 'COMM.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-10'}
 - Mensagens da coleta de teste:
     [info] Hingham: endereço de dados getbuildingpublichome.php (pedido simples); colunas: ['Application', 'Permit', 'Inspection', 'App.', 'Permit', 'COC', 'Insp.', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Parcel No.', 'Street No.', 'Street Name', 'Applicant', 'Owner', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status', 'Att.']
     [info] Hingham: 20 cabeçalhos para 17 células; cabeçalhos sem dado: ['application', 'inspection']
@@ -283,7 +285,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us/attleboro/loginuser.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.net/Attleboro/building/homepage.asp | https://permiteyes.us/attleboro/loginuser.php
 - Endereços de dados candidatos: https://permiteyes.us/attleboro/publicattachments.php?application_id= | https://permiteyes.us/attleboro/controller/getvalues_controller.php | https://www.cityofattleboro.us/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback= | https://permiteyes.us/attleboro/controller/userregistration_controller.php
-- Coleta de teste (14 dias): 70 permits. Exemplo: {'permit_number': 'R-26-2110', 'address': '500 mendon rd u44 castle rd', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
+- Coleta de teste (14 dias): 60 permits. Exemplo: {'permit_number': 'R-26-2110', 'address': '500 mendon rd u44 castle rd', 'permit_type': 'RESI.', 'category': 'Unspecified', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
     [info] Attleboro: endereço de dados getpublichome.php (pedido completo); colunas: ['App.', 'Permit', 'COC', 'Insp.', 'Fee', 'Sign Off', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Appl. Type', 'Permit Number', 'Appl. Status', 'Att.']
     [info] Attleboro: ordenação por Issue Date (decrescente) confirmada; mais novos no início
@@ -329,14 +331,14 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us/taunton/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.us/taunton/loginuser.php | https://permiteyes.us/taunton/publicview.php
 - Endereços de dados candidatos: https://permiteyes.us/taunton/controller/getvalues_controller.php | https://permiteyes.us/taunton/ajax/getpublicview.php | https://www.taunton-ma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback= | https://permiteyes.us/taunton/controller/userregistration_controller.php
-- Coleta de teste (14 dias): 36 permits. Exemplo: {'permit_number': 'BP-2027-0842', 'address': '40 edgewater lane', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': 57955.0, 'contractor': 'kristopher maiato', 'issue_date': '2026-12-08'}
+- Coleta de teste (14 dias): 30 permits. Exemplo: {'permit_number': 'BP-2027-0842', 'address': '40 edgewater lane', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': 57955.0, 'contractor': 'kristopher maiato', 'issue_date': '2026-12-08'}
 - Mensagens da coleta de teste:
     [info] Taunton: endereço de dados getpublicview.php (pedido simples); colunas: ['App.', 'Permit', 'Insp.', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Site Address', 'Applicant', 'Owner', 'Contractor Name', 'Estimated Cost', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status']
     [info] Taunton: 15 cabeçalhos para 14 células; cabeçalhos sem dado: ['applicant']
-    [info] Taunton: 42009 registros; data no início=2022-05-10, no fim=2026-12-15; mais novos no end
+    [info] Taunton: 42010 registros; data no início=2022-05-10, no fim=2026-12-15; mais novos no end
     [info] Taunton: exemplo de linha: {'ap_no': '5990', 'appl_date': '12/20/21', 'issue_date': '03/08/22', 'site_address': '141 oak street', 'owner': 'city of taunton', 'contractor_name': 'test', 'estimated_cost': '1000.00', 'brief_description': 'water heater replacement', 'appl_type': 'PLUMB.', 'permit_number': 'P-22-0001', 'appl_status': 'Closed'}
-    [info] Taunton: tipos nas 200 linhas lidas: [('PLUMB.', 54), ('GAS', 46), ('ELECT.', 42), ('RESI.', 35), ('CI', 21), ('COMM.', 1), ('CO (Comm)', 1)]
-    [info] Taunton: 164 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
+    [info] Taunton: tipos nas 200 linhas lidas: [('PLUMB.', 54), ('GAS', 45), ('ELECT.', 42), ('RESI.', 36), ('CI', 21), ('COMM.', 1), ('CO (Comm)', 1)]
+    [info] Taunton: 163 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
     [info] Taunton: data mais recente encontrada: 2026-12-15
 
 ### Falmouth (massachusetts) — confirmed
@@ -346,7 +348,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 - https://permiteyes.us/falmouth/loginuser.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Portais encontrados na página da prefeitura: https://permiteyes.us/falmouth/userregistration.php | https://permiteyes.us/falmouth/loginuser.php | https://permiteyes.us/falmouth/publicview.php
 - Endereços de dados candidatos: https://permiteyes.us/falmouth/publicattachments.php?application_id= | https://permiteyes.us/falmouth/controller/getvalues_controller.php | https://permiteyes.us/falmouth/ajax/getbuildingpublichome.php | https://www.falmouthma.gov/api/v1/SplashModal/Get | https://maps.googleapis.com/maps/api/js?v=3.exp&key= | https://maps.googleapis.com/maps/api/js?v=3.exp&callback= | https://permiteyes.us/falmouth/controller/sitedetails_controller.php | https://permiteyes.us/falmouth/controller/userregistration_controller.php | https://permiteyes.us/falmouth/controller/duplicationcheck_controller.php?action=Email | https://permiteyes.us/falmouth/controller/duplicationcheck_controller.php?action=Username
-- Coleta de teste (14 dias): 50 permits. Exemplo: {'permit_number': 'REP-26-3027', 'address': '232 lake shore dr', 'permit_type': 'REP', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-11'}
+- Coleta de teste (14 dias): 47 permits. Exemplo: {'permit_number': 'REP-26-3027', 'address': '232 lake shore dr', 'permit_type': 'REP', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-11'}
 - Mensagens da coleta de teste:
     [info] Falmouth: endereço de dados getbuildingpublichome.php (pedido simples); colunas: ['Application', 'Permit', 'Inspection', 'App.', 'Permit', 'COC', 'Insp.', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Unit No.', 'Parcel No.', 'Street No.', 'Street Name', 'Applicant', 'Owner', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status', 'Att.']
     [info] Falmouth: 21 cabeçalhos para 18 células; cabeçalhos sem dado: ['application', 'inspection']
@@ -392,19 +394,19 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 ### Braintree (massachusetts) — confirmed
 - https://permiteyes.us/braintree/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Endereços de dados candidatos: https://permiteyes.us/braintree/controller/getvalues_controller.php
-- Coleta de teste (14 dias): 63 permits. Exemplo: {'permit_number': 'R-26-1614', 'address': '35 elm knoll road', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
+- Coleta de teste (14 dias): 55 permits. Exemplo: {'permit_number': 'R-26-1614', 'address': '35 elm knoll road', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
     [info] Braintree: endereço de dados getbuildingpublichome.php (pedido completo); colunas: ['Application', 'Permit', 'COC', 'Inspection', 'Fee', 'Sign Off', 'Appl. Date', 'Issue Date', 'Applicant Name', 'Site Address', 'Brief Description', 'Appl. Type', 'Appl. Status', 'Permit Number', '']
     [info] Braintree: ordenação por Issue Date (decrescente) confirmada; mais novos no início
     [info] Braintree: exemplo de linha: {'appl_date': '07/01/15', 'issue_date': '07/01/15', 'applicant_name': 'john mara', 'site_address': '59 joseph rd', 'brief_description': 'supply and install 2 new heating and cooling systems in the conditioned space', 'appl_type': 'SHT MTL', 'appl_status': 'Permit Issued', 'permit_number': 'SH-15-0002'}
-    [info] Braintree: tipos nas 300 linhas lidas: [('PLUMB.', 88), ('ELECT.', 68), ('RESI.', 57), ('GAS', 46), ('COMM.', 13), ('TRENCH', 6), ('RSP', 6), ('SHT MTL', 5), ('SIGN', 5), ('MECH', 3), ('CO', 1), ('CI', 1), ('SFA', 1)]
-    [info] Braintree: 223 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
+    [info] Braintree: tipos nas 200 linhas lidas: [('PLUMB.', 56), ('ELECT.', 55), ('RESI.', 42), ('GAS', 15), ('COMM.', 9), ('SHT MTL', 5), ('TRENCH', 5), ('SIGN', 5), ('RSP', 4), ('MECH', 2), ('CO', 1), ('CI', 1)]
+    [info] Braintree: 145 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
     [info] Braintree: data mais recente encontrada: 2026-12-15
 
 ### Easthampton (massachusetts) — confirmed
 - https://permiteyes.us/easthampton/publicview.php → HTTP 200 · título: Permiteyes · plataforma: PermitEyes · robots.txt: permitido
 - Endereços de dados candidatos: https://permiteyes.us/easthampton/publicattachments.php?application_id= | https://permiteyes.us/easthampton/controller/getvalues_controller.php | https://permiteyes.us/easthampton/ajax/getpublichome.php
-- Coleta de teste (14 dias): 8 permits. Exemplo: {'permit_number': 'R-26-0940', 'address': '1 gross ln', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-01'}
+- Coleta de teste (14 dias): 5 permits. Exemplo: {'permit_number': 'R-26-0934', 'address': '23 west st', 'permit_type': 'RESI.', 'category': 'Renovation', 'estimated_value': None, 'contractor': None, 'issue_date': '2026-12-04'}
 - Mensagens da coleta de teste:
     [info] Easthampton: endereço de dados getpublichome.php (pedido simples); colunas: ['Application', 'Permit', 'Inspection', 'App.', 'Permit', 'COC', 'Insp.', 'Fee', 'Sign Off', 'Ap. No.', 'Appl. Date', 'Issue Date', 'Unit No.', 'Site Address', 'Street No.', 'Street Name', 'Applicant', 'Owner', 'Brief Description', 'Appl. Type', 'Permit Number', 'Appl. Status', 'Att.']
     [info] Easthampton: 24494 registros; data no início=2022-06-28, no fim=2026-12-15; mais novos no end
@@ -607,8 +609,8 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 ### Orlando (florida) — experimental
 - Coleta de teste (14 dias): 336 permits. Exemplo: {'permit_number': 'MEC2026-14146', 'address': '3504 FINCH ST', 'permit_type': 'Addition', 'category': 'Addition', 'estimated_value': 15900.0, 'contractor': 'ARTHUR ANDRADE (MEC) (FROSTY AIR SOLUTIONS CORP)', 'issue_date': '2026-12-15'}
 - Mensagens da coleta de teste:
-    [info] Orlando / Permit Applications (ryhf-m453) COLUNAS: [':@computed_region_bgqw_styj', ':@computed_region_gsfg_ku74', 'application_status', 'application_type', 'collect_permit_fees_date', 'commissioner_district', 'contractor', 'contractor_address', 'contractor_name', 'day_to_issuance', 'estimated_cost', 'geocoded_column', 'issue_permit_date', 'location', 'neighborhood', 'of_cycles', 'of_pdoxwkflw', 'parcel_number', 'parcel_owner_name', 'pending_issuance_date', 'permit_address', 'permit_number', 'plan_review_type', 'prescreen_completed_date', 'private_provider', 'private_provider_company_name', 'private_provider_qualifier_name', 'processed_date', 'project_name', 'property_owner_name', 'square_footage', 'under_review_date', 'worktype']
-    [info] Orlando / Permit Applications EXEMPLO: {'permit_number': 'BLD2025-19013', 'application_type': 'Building Permit', 'parcel_number': '302219856004090', 'worktype': 'New', 'permit_address': '1730 WELTIN ST', 'property_owner_name': ' MEYER AMY PARKER LIFE ESTATE, REM: RUTH ELIZABETH PRITCHARD', 'parcel_owner_name': ' ALTO BRAVO DEVELOPMENT LLC', 'contractor': 'RICHARD A LEMLEY (BLD) (FIESTA CONTRACTING INC)', 'contractor_name': 'FIESTA CONTRACTING INCORPORATED', 'contractor_address': '1637 SUNBURST WAY,KISSIMMEE, FL 34744', 'plan_review_type': 'Residential 1/2', 'estimated_cost': '305000', 'processed_date': '2025-09-08T00:00:00.000', 'under_review_date': '2026-04-21T00:00:00.000', 'prescreen_completed_date': '2025-09-08T00:00:00.000', 'of_cycles': '2', 'of_pdoxwkflw': '0', 'collect_permit_fees_date': '2026-04-21T00:00:00.000', 'geocoded_column': "{'type': 'Point', 'coordinates': [-81.35824, 28.56276]}", 'pending_issuance_date': '2026-04-22T00:00:00.000', 'issue_permit_date': '2026-04-22T00:00:00.000', 'day_to_issuance': '226', 'project_name': 'PP - SINGLE FAMILY HOME LOT 2', 'application_status': 'Open', 'location': 'TANDEM DUPLEX REAR HOUSE', 'square_footage': '1505', 'neighborhood': 'Colonialtown North', 'commissioner_district': '4', 'private_provider': 'Yes', 'private_provider_company_name': 'UES PROFESSIONAL SOLUTIONS LLC', 'private_provider_qualifier_name': 'RABENS (UES PROFESSIONAL SOLUTIONS, LLC.)', ':@computed_region_bgqw_styj': '2', ':@computed_region_gsfg_ku74': '33'}
+    [info] Orlando / Permit Applications (ryhf-m453) COLUNAS: ['application_status', 'application_type', 'collect_permit_fees_date', 'commissioner_district', 'contractor', 'contractor_address', 'contractor_name', 'contractor_phone_number', 'estimated_cost', 'final_date', 'issue_permit_date', 'neighborhood', 'of_cycles', 'of_pdoxwkflw', 'parcel_number', 'parcel_owner_name', 'pending_issuance_date', 'permit_address', 'permit_number', 'plan_review_type', 'prescreen_completed_date', 'private_provider', 'private_provider_company_name', 'private_provider_qualifier_name', 'processed_date', 'project_name', 'property_owner_name', 'square_footage', 'worktype']
+    [info] Orlando / Permit Applications EXEMPLO: {'permit_number': 'ENG2025-12467', 'application_type': 'Engineering', 'parcel_number': '302427499207000', 'worktype': 'Comm', 'final_date': '2026-08-13T00:00:00.000', 'permit_address': '6057 LAKE NONA BLVD', 'property_owner_name': ' LN WEST RETAIL CENTER LLC', 'parcel_owner_name': ' LN WEST RETAIL CENTER LLC', 'contractor': 'RICARDO S RODRIGUEZ (RYCON CONSTRUCTION)', 'contractor_name': 'MTCI PRIVATE PROVIDER SERVICES LLC', 'contractor_address': '15471 SW 12TH STREET,SUITE 205,SUNRISE, FL 33326', 'contractor_phone_number': '(954)851-9494', 'plan_review_type': 'Commercial', 'estimated_cost': '0', 'processed_date': '2025-12-01T00:00:00.000', 'prescreen_completed_date': '2025-12-01T00:00:00.000', 'of_cycles': '1', 'of_pdoxwkflw': '0', 'collect_permit_fees_date': '2025-12-01T00:00:00.000', 'pending_issuance_date': '2025-12-01T00:00:00.000', 'issue_permit_date': '2025-12-01T00:00:00.000', 'project_name': "PP- DICK'S SPORTING GOODS LAKE NONA", 'application_status': 'Finaled', 'square_footage': '0', 'neighborhood': 'Lake Nona South', 'commissioner_district': '1', 'private_provider': 'Yes', 'private_provider_company_name': 'MTCI PRIVATE PROVIDER SERVICES LLC', 'private_provider_qualifier_name': 'KHIRSUKHANI (MTCI PRIVATE PROVIDER SERVICES LLC)'}
     [info] Orlando / Permit Applications: permit mais recente emitido em: [{'latest': '2026-12-15T00:00:00.000'}]
     [info] Orlando / Permit Applications: 1000 registros recentes encontrados
     [info] Orlando: 664 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
