@@ -681,6 +681,8 @@ class FileReportAdapter(BaseAdapter):
             return out
         text = "\n".join(text_pages)
         starts = [m.start() for m in re.finditer(rec_re, text)]
+        print(f"[info] {self.city}: PDF sem tabela; lendo pelo texto ({len(starts)} registros). Amostra: "
+              f"{re.sub(r'\s+', ' ', text[starts[0]:starts[0] + 400]) if starts else text[:400]!r}")
         types = self.config.get("work_types", [])
         for i, s in enumerate(starts):
             chunk = re.sub(r"\s+", " ", text[s: starts[i + 1] if i + 1 < len(starts) else len(text)])
@@ -698,10 +700,13 @@ class FileReportAdapter(BaseAdapter):
                 before = re.sub(r"Building Permit\s*-\s*\w+", "", before)
                 words = re.findall(r"[A-Za-z][A-Za-z.'\-]*", before)
                 applicant = " ".join(words[-4:]) if words else None
-            wtype = next((t for t in types if re.search(re.escape(t), chunk, re.I)), None)
-            desc = chunk
-            if wtype:
-                desc = chunk.split(wtype, 1)[1]
+            wm = None
+            for t in types:
+                wm = re.search(re.escape(t), chunk, re.I)
+                if wm:
+                    break
+            wtype = wm.group(0) if wm else None
+            desc = chunk[wm.end():] if wm else chunk
             desc = re.sub(r"\$\s?[\d,]+(?:\.\d{2})?", "", desc).strip()[:300]
             out.append({
                 "permit_number": num,
