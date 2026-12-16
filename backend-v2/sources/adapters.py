@@ -681,8 +681,9 @@ class FileReportAdapter(BaseAdapter):
             return out
         text = "\n".join(text_pages)
         starts = [m.start() for m in re.finditer(rec_re, text)]
-        print(f"[info] {self.city}: PDF sem tabela; lendo pelo texto ({len(starts)} registros). Amostra: "
-              f"{re.sub(r'\s+', ' ', text[starts[0]:starts[0] + 400]) if starts else text[:400]!r}")
+        sample = text[starts[0]:starts[0] + 400] if starts else text[:400]
+        sample = re.sub(r"\s+", " ", sample)
+        print(f"[info] {self.city}: PDF sem tabela; lendo pelo texto ({len(starts)} registros). Amostra: {sample!r}")
         types = self.config.get("work_types", [])
         for i, s in enumerate(starts):
             chunk = re.sub(r"\s+", " ", text[s: starts[i + 1] if i + 1 < len(starts) else len(text)])
