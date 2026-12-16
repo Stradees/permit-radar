@@ -1,6 +1,6 @@
 # Permit Radar — teste de saúde das cidades (2026-12-16)
 
-Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_required: 4, needs_adapter: 2, planning_only: 1, robots_blocked: 15, to_investigate: 20
+Resumo por situação: address_only: 2, confirmed: 26, experimental: 2, login_required: 4, needs_adapter: 2, planning_only: 1, robots_blocked: 15, to_investigate: 20
 
 | Cidade | Situação | Acesso | Páginas no ar | Plataforma detectada | Coleta de teste |
 | --- | --- | --- | --- | --- | --- |
@@ -8,7 +8,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
 | Cambridge (massachusetts) | confirmed | open_data_api | — | — | 26 permits |
 | Worcester (massachusetts) | confirmed | open_data_api | — | — | 151 permits |
 | Reading (massachusetts) | confirmed | file_report | 3/3 | CivicPlus, OpenGov/ViewpointCloud | 52 permits |
-| Wellesley (massachusetts) | experimental | file_report | — | — | 73 permits |
+| Wellesley (massachusetts) | confirmed | file_report | — | — | 73 permits |
 | Natick (massachusetts) | to_investigate | search_by_address_or_record | 1/1 | OpenGov/ViewpointCloud | — |
 | Newton (massachusetts) | robots_blocked | search_by_address_or_record | 1/2 | OpenGov/ViewpointCloud | — |
 | Brookline (massachusetts) | needs_adapter | search_by_address_or_record | 4/4 | Accela | — |
@@ -115,8 +115,8 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
     [info] Reading: 112 linhas em https://www.readingma.gov/DocumentCenter/View/25226/October-2026---Building-Permits-Issued
     [info] Reading: 66 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
 
-### Wellesley (massachusetts) — experimental
-- Coleta de teste (14 dias): 73 permits. Exemplo: {'permit_number': 'RES-26-911', 'address': '617-839-7097 81 GLEN ROAD, WELLESLEY, MA 02481', 'permit_type': 'addition', 'category': 'Addition', 'estimated_value': 670000.0, 'contractor': 'Silvano Malafaia', 'issue_date': '2026-10-29'}
+### Wellesley (massachusetts) — confirmed
+- Coleta de teste (14 dias): 73 permits. Exemplo: {'permit_number': 'RES-26-911', 'address': '81 GLEN ROAD, WELLESLEY, MA 02481', 'permit_type': 'Addition', 'category': 'Addition', 'estimated_value': 670000.0, 'contractor': 'Silvano Malafaia', 'issue_date': '2026-10-29'}
 - Mensagens da coleta de teste:
     [info] Wellesley: 1 arquivo(s) de relatório encontrado(s)
     [info] Wellesley: arquivo de 716186 bytes, tipo application/pdf, início b'%PDF-1.7'
@@ -124,7 +124,7 @@ Resumo por situação: address_only: 2, confirmed: 25, experimental: 3, login_re
     [info] Wellesley: PDF sem tabela; lendo pelo texto (975 registros). Amostra: 'RES-26-749 Building Permit - Residential James Youngblood (1603) 765-2375 62 CARISBROOKE ROAD, WELLESLEY, MA 02481 9/22/2026 14:16 Active 71-2 Sullivan, Sean T, Trustee & 62 Carisbrooke 1936 SR20 125352 Remove existing pool, build new pool and pool house Accessory Building $1,500,000.00 Road Nominee Trust RES-26-700 Building Permit - Residential Conor Sullivan (617) 365-2424 229 LOWELL ROAD, WELLE'
     [info] Wellesley: 975 registros lidos do texto do PDF
     [info] Wellesley: 975 linhas em https://wellesleyma.gov/Archive.aspx?ADID=984
-    [info] Wellesley: 14 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
+    [info] Wellesley: 15 permits de especialidade/administrativos ignorados (elétrico, hidráulico, gás, alarme, certificados...)
 
 ### Natick (massachusetts) — to_investigate
 - https://natickma.portal.opengov.com/ → HTTP 200 · título: OpenGov · plataforma: OpenGov/ViewpointCloud · robots.txt: NÃO permitido
